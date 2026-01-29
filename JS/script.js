@@ -11,7 +11,7 @@ document.addEventListener("DOMContentLoaded", () => {
     userResponse = "Guest";
   }
 
-  greeting.textContent = `Hi, ${userResponse} 👋 Welcome to AITECH!`;
+  greeting.textContent = `Hi, ${userResponse} 👋`;
 
   // ================= CURRENT TIME =================
   function getCurrentTime() {

@@ -53,27 +53,75 @@ nav a {
 /* ================= SECTION GLOBAL ================= */
 .section {
   min-height: 100vh;
-  padding: 100px 40px 40px; /* ⬅️ aman dari navbar */
-  display: flex;
-  justify-content: center;
-  align-items: center;
-
-  /* ⬅️ INI FIX UTAMA MASALAH KAMU */
+  padding: 100px 40px 40px;
   scroll-margin-top: 80px;
+}
+
+/* ===== GLOBAL SECTION TITLE ===== */
+.section-title {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 40px;
+  width: 100%;
 }
 
 /* ================= BACKGROUND ================= */
 .home {
   background-color: #f4f1de;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
-.about {
-  background-color: #ece5bc;
+/* ===== HOME ===== */
+.home-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.home-text {
+  max-width: 50%;
+}
+
+.home-text h1 {
+  font-size: 40px;
+  margin: 10px 0;
+}
+
+.home-text h2 {
+  font-size: 28px;
+  color: #8FB9A8;
+}
+
+.home-image img {
+  width: 420px;
+  border-radius: 12px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .home-wrapper {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .home-text {
+    max-width: 100%;
+  }
+
+  .home-image img {
+    width: 100%;
+  }
 }
 
 /* ================= ABOUT SECTION ================= */
 .about {
   background-color: #ece5bc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .about-wrapper {
@@ -123,25 +171,15 @@ nav a {
   font-weight: 500;
 }
 
-
-.vision {
+/* ================= VISION SECTION ================= */
+.vision-section {
   background-color: #d8e1d2;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
 }
 
-.contact {
-  background-color: #F8FAF9;
-}
-
-/* ================= CARD ================= */
-.card {
-  background: #fff;
-  padding: 2rem;
-  border-radius: 20px;
-  max-width: 500px;
-  width: 100%;
-}
-
-/* ================= VISION ================= */
 .vision-wrapper {
   display: flex;
   gap: 2rem;
@@ -167,7 +205,15 @@ nav a {
   color: #555;
 }
 
-/* ================= CONTACT ================= */
+/* ================= CONTACT SECTION ================= */
+.contact {
+  background-color: #F8FAF9;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+}
+
 .contact-wrapper {
   display: flex;
   gap: 3rem;
@@ -231,7 +277,6 @@ nav a {
   align-items: center;
   gap: 6px;
 }
-
 
 /* RESULT */
 .result-box {
